@@ -1,0 +1,25 @@
+{
+  "name": "repq",
+  "displayName": "RepQ Coach",
+  "version": "1.0.0",
+  "description": "Your strength coach in Claude: reads your RepQ plan and training history, explains your progress, logs workouts you tell it about and changes or plans your week, with RepQ checking every change for safety on your iPhone.",
+  "author": {
+    "name": "NessaWorks LLC",
+    "url": "https://repq.nessaworks.com"
+  },
+  "homepage": "https://repq.nessaworks.com",
+  "license": "MIT",
+  "keywords": [
+    "fitness",
+    "strength training",
+    "workout",
+    "gym",
+    "coach"
+  ],
+  "icon": "./icon.png",
+  "documentationUrl": "https://github.com/harshrohit/repq-plugin#readme",
+  "supportUrl": "https://github.com/harshrohit/repq-plugin/issues",
+  "privacyPolicyUrl": "https://repq.nessaworks.com/privacy/",
+  "termsOfServiceUrl": "https://repq.nessaworks.com/terms/",
+  "repository": "https://github.com/harshrohit/repq-plugin"
+}

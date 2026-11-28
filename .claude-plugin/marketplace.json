@@ -1,0 +1,17 @@
+{
+  "name": "repq",
+  "owner": {
+    "name": "NessaWorks LLC",
+    "url": "https://repq.nessaworks.com"
+  },
+  "metadata": {
+    "description": "RepQ's official plugin: the RepQ Coach skill and the RepQ connector."
+  },
+  "plugins": [
+    {
+      "name": "repq",
+      "source": "./",
+      "description": "Your strength coach in Claude: reads your RepQ plan and training history, explains your progress, logs workouts you tell it about and changes or plans your week, with RepQ checking every change for safety on your iPhone."
+    }
+  ]
+}

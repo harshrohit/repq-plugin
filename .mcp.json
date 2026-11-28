@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "repq": {
+      "type": "http",
+      "url": "https://mcp.repq.nessaworks.com/mcp"
+    }
+  }
+}
