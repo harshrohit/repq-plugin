@@ -114,10 +114,14 @@ planned it.
 - Warmups and cooldowns: leave them out and RepQ picks moves for the day's
   body parts. If `get_this_weeks_plan` shows chosen moves for a day you are
   sending, send them again to keep them; leaving them out replaces them. To
-  choose new ones, use only names from `list_warmup_cooldown_moves`.
+  choose new ones, use only names from `list_warmup_cooldown_moves`, picked
+  for the body parts the day trains (full-body moves suit any day, and any
+  move suits a cardio-only day).
+- Exercises: use only ones `search_exercises` doesn't mark "not with the
+  user's equipment"; RepQ leaves those out of any plan.
 - Weights: use weights the user owns. RepQ allows weight jumps of at most
-  10% and fixes a bigger one with a note, so stay within that. For band exercises, give the
-  band level, not a weight.
+  10% and fixes a bigger one with a note, so stay within that. For band
+  exercises, give the band level, not a weight.
 - Describe the change and get a yes before sending.
 - Tell them nothing changes until RepQ applies it on the phone: it checks the
   plan against their equipment, injuries and safe weight jumps, may adjust it
@@ -146,8 +150,9 @@ questions about it and change it when asked.
 
 Use `get_inbox` to tell the user what happened to a workout or plan you sent:
 waiting for the phone, added, undone or declined by the user (a logged
-workout can be undone in RepQ for 24 hours), rejected (say why) or expired. Pass on
-any notes RepQ added; they are written to the user, so "you" means them.
+workout can be undone in RepQ for 24 hours), rejected (say why) or expired.
+Pass on any notes RepQ added; they are written to the user, so "you" means
+them.
 
 If something hasn't arrived, the usual fix is opening RepQ on the iPhone that
 syncs their account.
