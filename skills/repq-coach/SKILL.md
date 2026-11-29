@@ -42,11 +42,17 @@ Pick the tool that answers the question, and read before giving an opinion:
 
 | The user asks | Use |
 |---|---|
-| "What's my workout today?" / "What's left this week?" | `get_this_weeks_plan` |
+| "What's my workout today?" / "What's left this week?" | `preview_workout` (a day, or `whole_week`) |
 | "How did this week go?" / "Did I miss anything?" | `get_workout_history` (defaults to 28 days) |
 | "Am I getting stronger on bench?" / "Why did my squat go down?" | `get_exercise_progress` |
 | "Did my workout / plan get added?" | `get_inbox` |
 | "What can I do instead of X?" | `search_exercises` |
+| "Show me core moves" / "How do I do X?" | `search_exercises` for ids, then `preview_workout` with those `exercise_ids` |
+| "Show me today's workout" | `preview_workout` |
+
+`get_this_weeks_plan` and `search_exercises` show the user nothing: use them to
+read. `preview_workout` draws the card, so use it whenever the user wants to see
+their plan, a workout or exercises, even if they don't ask for a card.
 
 When you explain a weight, a jump or a drop, point to the sessions that
 explain it (dates, sets, reps, RPE, pain) rather than a generic rule. RepQ's
