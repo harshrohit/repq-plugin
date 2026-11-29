@@ -47,6 +47,11 @@ Pick the tool that answers the question, and read before giving an opinion:
 | "Am I getting stronger on bench?" / "Why did my squat go down?" | `get_exercise_progress` |
 | "Did my workout / plan get added?" | `get_inbox` |
 | "What can I do instead of X?" | `search_exercises` |
+| "Show me core moves" / "How do I do X?" | `search_exercises` for ids, then `preview_workout` with those `exercise_ids` |
+| "Show me today's workout" | `preview_workout` |
+
+`search_exercises` shows the user nothing. Only `preview_workout` and the plan
+tools draw a card, so show exercises only when the user asks to see them.
 
 When you explain a weight, a jump or a drop, point to the sessions that
 explain it (dates, sets, reps, RPE, pain) rather than a generic rule. RepQ's
