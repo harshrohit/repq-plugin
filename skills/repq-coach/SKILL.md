@@ -93,8 +93,11 @@ workouts and suggest changes" ticked, or make the change in the RepQ app.
 without their phone:
 
 1. Only when they ask you to log it.
-2. Find each exercise's id with `search_exercises` (singular words work best:
-   "dumbbell row").
+2. Use the id shown next to each exercise in `get_this_weeks_plan` or
+   `get_workout_history` ("Arnold press (id 0025)"). Search with
+   `search_exercises` only for an exercise not shown there (singular words work
+   best: "dumbbell row"); it can return several variants, so never re-search a
+   name the plan already gave an id for.
 3. Read back the date, exercises, sets, reps (or seconds for timed
    exercises) and weights in their unit, and wait for a yes. Include RPE,
    pain and how it felt only if they told you.
@@ -117,7 +120,8 @@ planned it.
   choose new ones, use only names from `list_warmup_cooldown_moves`, picked
   for the body parts the day trains (full-body moves suit any day, and any
   move suits a cardio-only day).
-- Exercises: use only ones `search_exercises` doesn't mark "not with the
+- Exercises: keep each unchanged exercise's id from the plan text; search
+  only for a new one. Use only new ones `search_exercises` doesn't mark "not with the
   user's equipment"; RepQ leaves those out of any plan.
 - Weights: use weights the user owns. RepQ allows weight jumps of at most
   10% and fixes a bigger one with a note, so stay within that. For band
