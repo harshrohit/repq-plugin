@@ -129,9 +129,10 @@ planned it.
 - Exercises: keep each unchanged exercise's id from the plan text; search
   only for a new one. Use only new ones `search_exercises` doesn't mark "not with the
   user's equipment"; RepQ leaves those out of any plan.
-- Weights: use weights the user owns. RepQ allows weight jumps of at most
-  10% and fixes a bigger one with a note, so stay within that. For band
-  exercises, give the band level, not a weight.
+- Weights: use weights the user owns. RepQ lowers a weight heavier than the
+  user's recent sets allow for the reps you set, with a note, so build each
+  weight from what they logged and give fewer reps with a heavier weight. For
+  band exercises, give the band level, not a weight.
 - Describe the change and get a yes before sending.
 - Tell them nothing changes until RepQ applies it on the phone: it checks the
   plan against their equipment, injuries and safe weight jumps, may adjust it
