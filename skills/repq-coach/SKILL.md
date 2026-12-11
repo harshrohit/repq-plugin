@@ -131,8 +131,9 @@ planned it.
 - Exercises: keep each unchanged exercise's id from the plan text; search
   only for a new one. Use only new ones `search_exercises` doesn't mark "not with the
   user's equipment"; RepQ leaves those out of any plan.
-- Weights: use weights the user owns. When a weight is heavier than the
-  user's recent sets allow for the reps you set, RepQ sizes it the way it
+- Weights: use weights the user owns. What RepQ itself planned for a lift
+  this week (`get_this_weeks_plan`) always stands. When a weight is heavier
+  than the user's recent sets allow for the reps you set, RepQ sizes it the way it
   sizes its own plan, with a note: fewer reps at that weight while they stay
   in the lift's range, else a lighter weight with the reps that fit. So build
   each weight from what they logged and give fewer reps with a heavier
