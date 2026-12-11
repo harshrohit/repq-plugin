@@ -131,10 +131,16 @@ planned it.
 - Exercises: keep each unchanged exercise's id from the plan text; search
   only for a new one. Use only new ones `search_exercises` doesn't mark "not with the
   user's equipment"; RepQ leaves those out of any plan.
-- Weights: use weights the user owns. RepQ lowers a weight heavier than the
-  user's recent sets allow for the reps you set, with a note, so build each
-  weight from what they logged and give fewer reps with a heavier weight. For
-  band exercises, give the band level, not a weight.
+- Weights: use weights the user owns. When a weight is heavier than the
+  user's recent sets allow for the reps you set, RepQ sizes it the way it
+  sizes its own plan, with a note: fewer reps at that weight while they stay
+  in the lift's range, else a lighter weight with the reps that fit. So build
+  each weight from what they logged and give fewer reps with a heavier
+  weight. For band exercises, give the band level, not a weight.
+- Balance: RepQ notes a week missing a push, pull, squat, hinge or core lift,
+  one with too many sets for a muscle, or a day with two lifts that train the
+  same way. It keeps your lifts; plan a balanced week so there is nothing to
+  note.
 - Describe the change and get a yes before sending.
 - Tell them nothing changes until RepQ applies it on the phone: it checks the
   plan against their equipment, injuries and safe weight jumps, may adjust it
